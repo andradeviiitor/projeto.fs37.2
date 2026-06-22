@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loja</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="store-page">
+    <header class="store-header">
+      <div class="store-header-inner">
+        <a href="loja.html" class="store-logo">Loja</a>
+        <div class="store-search">
+          <input type="text" placeholder="Buscar produtos..." />
+        </div>
+        <div class="dropdown">
+          <input type="checkbox" id="filter-toggle" class="dropdown-toggle" />
+          <label for="filter-toggle" class="dropdown-trigger">
+            <span>Todos</span>
+            <svg
+              class="dropdown-arrow"
+              width="12"
+              height="12"
+              viewBox="0 0 12 12"
+              fill="none">
+              <path
+                d="M2 4L6 8L10 4"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </label>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item dropdown-item-active">Todos</li>
+            <li class="dropdown-item">Eletrônicos</li>
+            <li class="dropdown-item">Periféricos</li>
+            <li class="dropdown-item">Acessórios</li>
+            <li class="dropdown-item">Móveis</li>
+          </ul>
+        </div>
+        <nav class="store-nav">
+          <a href="index.html" class="store-nav-link">Entrar</a>
+          <a href="#" class="store-nav-link">Carrinho</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="store-main">
+      <aside class="store-sidebar">
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Preço</h3>
+          <div class="price-range">
+            <div class="price-range-track">
+              <div class="price-range-fill"></div>
+            </div>
+            <div class="price-inputs">
+              <div class="price-input-group">
+                <label>Min</label>
+                <input type="text" value="R$ 0" readonly />
+              </div>
+              <div class="price-input-group">
+                <label>Max</label>
+                <input type="text" value="R$ 2.000" readonly />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Avaliação</h3>
+          <div class="filter-options">
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="stars">★★★★★</span>
+              <span class="filter-label">5 estrelas</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="stars">★★★★☆</span>
+              <span class="filter-label">4+ estrelas</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="stars">★★★☆☆</span>
+              <span class="filter-label">3+ estrelas</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Disponibilidade</h3>
+          <div class="filter-options">
+            <label class="filter-option">
+              <input type="checkbox" checked />
+              <span class="filter-label">Em estoque</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="filter-label">Promoção</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Marca</h3>
+          <div class="filter-options">
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="filter-label">Logitech</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="filter-label">Sony</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="filter-label">Samsung</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" />
+              <span class="filter-label">Razer</span>
+            </label>
+          </div>
+        </div>
+      </aside>
+
+      <div class="store-content">
+        <h2 class="store-title">Produtos</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image">IMG</div>
+            <div class="product-info">
+              <h3 class="product-name">Fone de Ouvido</h3>
+              <p class="product-desc">
+                Som de alta qualidade com cancelamento de ruído.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">R$ 499</span>
+                <button class="btn btn-primary btn-small">Adicionar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">IMG</div>
+            <div class="product-info">
+              <h3 class="product-name">Teclado Mecânico</h3>
+              <p class="product-desc">
+                Switches blue, iluminação RGB e layout compacto.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">R$ 349</span>
+                <button class="btn btn-primary btn-small">Adicionar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">IMG</div>
+            <div class="product-info">
+              <h3 class="product-name">Mouse Gamer</h3>
+              <p class="product-desc">
+                Sensor de alta precisão com 12.000 DPI.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">R$ 199</span>
+                <button class="btn btn-primary btn-small">Adicionar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">IMG</div>
+            <div class="product-info">
+              <h3 class="product-name">Monitor 27"</h3>
+              <p class="product-desc">
+                Tela IPS, 144 Hz e cores vibrantes para trabalho.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">R$ 1.299</span>
+                <button class="btn btn-primary btn-small">Adicionar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">IMG</div>
+            <div class="product-info">
+              <h3 class="product-name">Cadeira Ergonômica</h3>
+              <p class="product-desc">
+                Ajustes de altura, lombar e apoio de braço.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">R$ 899</span>
+                <button class="btn btn-primary btn-small">Adicionar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">IMG</div>
+            <div class="product-info">
+              <h3 class="product-name">Webcam 4K</h3>
+              <p class="product-desc">
+                Imagem nítida para reuniões e streaming.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">R$ 459</span>
+                <button class="btn btn-primary btn-small">Adicionar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="store-footer">
+      <p>&copy; 2026 Loja. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
